@@ -1,5 +1,7 @@
 # Intermittent demand forecasting
 
+[![CI](https://github.com/Saminda44/intermittent-demand-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/Saminda44/intermittent-demand-forecasting/actions/workflows/ci.yml) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Part of Spare Parts AI](https://img.shields.io/badge/portfolio-Spare%20Parts%20AI-17314f)](https://github.com/Saminda44/spare-parts-ai)
+
 Forecasting spare-parts demand, where most items sell in only some months and the size of each sale varies widely. The project compares **classical intermittent-demand methods** (Croston, SBA, TSB), **smoothing baselines** and two **global models** (LightGBM and a GRU in PyTorch). All of them are scored in a **rolling-origin backtest**. Each demand class then gets its own model, chosen on the backtest and confirmed once on a **sealed 12-month holdout**.
 
 Part of the [Spare Parts AI portfolio](https://github.com/Saminda44/spare-parts-ai): it reads the gold tables of [spare-parts-ml-data-pipeline](https://github.com/Saminda44/spare-parts-ml-data-pipeline), and its forecasts feed the inventory projects.
