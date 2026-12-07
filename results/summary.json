@@ -1,0 +1,188 @@
+{
+  "mode": "demo",
+  "load_report": {
+    "order_lines": 26121,
+    "demand_lines": 25616,
+    "returned_lines_excluded": 505,
+    "part_numbers_renumbered": 0,
+    "parts": 300,
+    "months": 84,
+    "first_month": "2020-01",
+    "last_month": "2026-12"
+  },
+  "segments": {
+    "abc": {
+      "C": 159,
+      "B": 88,
+      "A": 53
+    },
+    "xyz": {
+      "Z": 200,
+      "Y": 71,
+      "X": 29
+    },
+    "fsn": {
+      "F": 192,
+      "S": 107,
+      "N": 1
+    }
+  },
+  "holdout_wape_pct_by_abc": {
+    "A": {
+      "moving_average_6": 93.9,
+      "naive": 121.0,
+      "selected_per_class": 84.9
+    },
+    "B": {
+      "moving_average_6": 109.5,
+      "naive": 111.1,
+      "selected_per_class": 94.5
+    },
+    "C": {
+      "moving_average_6": 111.5,
+      "naive": 127.0,
+      "selected_per_class": 101.0
+    }
+  },
+  "items": 300,
+  "months": 84,
+  "class_counts_at_holdout": {
+    "intermittent": 101,
+    "lumpy": 87,
+    "erratic": 59,
+    "smooth": 53
+  },
+  "selection_per_class": [
+    {
+      "demand_class": "erratic",
+      "best_model": "sba",
+      "best_rmsse": 0.7126,
+      "incumbent_rmsse": 0.7741,
+      "gain_vs_incumbent_pct": 7.94,
+      "chosen": "sba"
+    },
+    {
+      "demand_class": "intermittent",
+      "best_model": "sba",
+      "best_rmsse": 0.7649,
+      "incumbent_rmsse": 0.8156,
+      "gain_vs_incumbent_pct": 6.22,
+      "chosen": "sba"
+    },
+    {
+      "demand_class": "lumpy",
+      "best_model": "sba",
+      "best_rmsse": 0.6935,
+      "incumbent_rmsse": 0.7683,
+      "gain_vs_incumbent_pct": 9.73,
+      "chosen": "sba"
+    },
+    {
+      "demand_class": "smooth",
+      "best_model": "lightgbm_global",
+      "best_rmsse": 0.7391,
+      "incumbent_rmsse": 0.8548,
+      "gain_vs_incumbent_pct": 13.54,
+      "chosen": "lightgbm_global"
+    }
+  ],
+  "holdout": [
+    {
+      "model": "selected_per_class",
+      "mean_mase": 0.996,
+      "mean_rmsse": 0.721,
+      "wape_pct": 90.866,
+      "bias_pct": -2.438,
+      "total_level_wape_pct": 17.233
+    },
+    {
+      "model": "sba",
+      "mean_mase": 1.001,
+      "mean_rmsse": 0.724,
+      "wape_pct": 91.258,
+      "bias_pct": -5.328,
+      "total_level_wape_pct": 20.778
+    },
+    {
+      "model": "croston",
+      "mean_mase": 1.014,
+      "mean_rmsse": 0.729,
+      "wape_pct": 92.682,
+      "bias_pct": -0.345,
+      "total_level_wape_pct": 20.81
+    },
+    {
+      "model": "tsb",
+      "mean_mase": 1.017,
+      "mean_rmsse": 0.731,
+      "wape_pct": 92.979,
+      "bias_pct": -0.801,
+      "total_level_wape_pct": 20.766
+    },
+    {
+      "model": "ses",
+      "mean_mase": 1.065,
+      "mean_rmsse": 0.761,
+      "wape_pct": 98.887,
+      "bias_pct": 5.076,
+      "total_level_wape_pct": 22.983
+    },
+    {
+      "model": "damped_holt",
+      "mean_mase": 1.09,
+      "mean_rmsse": 0.781,
+      "wape_pct": 101.841,
+      "bias_pct": 6.863,
+      "total_level_wape_pct": 25.159
+    },
+    {
+      "model": "moving_average_6",
+      "mean_mase": 1.1,
+      "mean_rmsse": 0.794,
+      "wape_pct": 101.813,
+      "bias_pct": 5.272,
+      "total_level_wape_pct": 27.251
+    },
+    {
+      "model": "gru_global",
+      "mean_mase": 1.172,
+      "mean_rmsse": 0.801,
+      "wape_pct": 108.686,
+      "bias_pct": 30.852,
+      "total_level_wape_pct": 30.852
+    },
+    {
+      "model": "lightgbm_global",
+      "mean_mase": 1.231,
+      "mean_rmsse": 0.86,
+      "wape_pct": 106.821,
+      "bias_pct": 23.967,
+      "total_level_wape_pct": 23.967
+    },
+    {
+      "model": "naive",
+      "mean_mase": 1.27,
+      "mean_rmsse": 0.943,
+      "wape_pct": 119.624,
+      "bias_pct": 5.727,
+      "total_level_wape_pct": 19.683
+    },
+    {
+      "model": "seasonal_naive",
+      "mean_mase": 1.198,
+      "mean_rmsse": 0.964,
+      "wape_pct": 115.041,
+      "bias_pct": 7.5,
+      "total_level_wape_pct": 8.221
+    }
+  ],
+  "headline": {
+    "selected_rmsse": 0.721,
+    "incumbent_rmsse": 0.794,
+    "rmsse_gain_pct": 9.19,
+    "selected_bias_pct": -2.438,
+    "incumbent_bias_pct": 5.272,
+    "selected_total_wape_pct": 17.233,
+    "incumbent_total_wape_pct": 27.251
+  }
+}

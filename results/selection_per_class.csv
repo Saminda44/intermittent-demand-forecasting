@@ -1,0 +1,5 @@
+demand_class,best_model,best_rmsse,incumbent_rmsse,gain_vs_incumbent_pct,chosen
+erratic,sba,0.7126,0.7741,7.94,sba
+intermittent,sba,0.7649,0.8156,6.22,sba
+lumpy,sba,0.6935,0.7683,9.73,sba
+smooth,lightgbm_global,0.7391,0.8548,13.54,lightgbm_global

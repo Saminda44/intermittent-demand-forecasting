@@ -1,0 +1,12 @@
+model,erratic,intermittent,lumpy,smooth
+croston,0.737,0.74,0.688,0.767
+damped_holt,0.791,0.779,0.752,0.821
+gru_global,0.796,0.801,0.797,0.81
+lightgbm_global,0.792,0.883,0.95,0.746
+moving_average_6,0.788,0.787,0.76,0.869
+naive,1.002,0.954,0.884,0.954
+sba,0.729,0.736,0.681,0.766
+seasonal_naive,1.012,1.007,0.917,0.905
+selected_per_class,0.729,0.736,0.681,0.746
+ses,0.768,0.766,0.731,0.793
+tsb,0.738,0.745,0.689,0.765

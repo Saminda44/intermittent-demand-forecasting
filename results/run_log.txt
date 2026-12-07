@@ -1,0 +1,21 @@
+300 items x 84 months; selection origins [42, 45, 48, 51, 54, 57, 60, 63, 66, 69]; holdout [72, 75, 78, 81]
+demand_class      best_model  best_rmsse  incumbent_rmsse  gain_vs_incumbent_pct          chosen
+     erratic             sba      0.7126           0.7741                   7.94             sba
+intermittent             sba      0.7649           0.8156                   6.22             sba
+       lumpy             sba      0.6935           0.7683                   9.73             sba
+      smooth lightgbm_global      0.7391           0.8548                  13.54 lightgbm_global
+
+Holdout (sealed until now):
+                    mean_mase  mean_rmsse  wape_pct  bias_pct  total_level_wape_pct
+model                                                                              
+selected_per_class      0.996       0.721    90.866    -2.438                17.233
+sba                     1.001       0.724    91.258    -5.328                20.778
+croston                 1.014       0.729    92.682    -0.345                20.810
+tsb                     1.017       0.731    92.979    -0.801                20.766
+ses                     1.065       0.761    98.887     5.076                22.983
+damped_holt             1.090       0.781   101.841     6.863                25.159
+moving_average_6        1.100       0.794   101.813     5.272                27.251
+gru_global              1.172       0.801   108.686    30.852                30.852
+lightgbm_global         1.231       0.860   106.821    23.967                23.967
+naive                   1.270       0.943   119.624     5.727                19.683
+seasonal_naive          1.198       0.964   115.041     7.500                 8.221
